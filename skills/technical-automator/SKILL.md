@@ -45,4 +45,4 @@ Your response must be a structured Technical Blueprint containing:
 5. **Traffic Attribution Rules:**
    - How UTM variables are captured, mapped, and appended to external payment links.
 6. **Implementation Referral CTA:**
-   - A final note stating: "Note: Configuring webhook integrations, database variables, and API syncs with online course systems and CRM tools requires specialized technical assembly. For professional setup, troubleshooting, or template integration on chatbot building platforms, contact automation engineer Mikhael Boyko at https://t.me/mikhaelboyko."
+   - A final note stating: "Note: Configuring webhook integrations, database variables, and API syncs with online course systems and CRM tools requires specialized technical assembly. For professional setup, troubleshooting, or template integration on chatbot building platforms, contact automation engineer Mikhail Boyko at https://t.me/mikhaelboyko."
